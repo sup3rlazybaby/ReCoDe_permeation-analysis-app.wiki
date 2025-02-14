@@ -1,53 +1,24 @@
-# User Guide
+# Theory of Time Lag Analysis
 
-## Data File Requirements
+## Basic Principles
 
-### Excel File Format
-- File type: `.xlsx`
-- Required columns:
-  - Time (s)
-  - Pressure (bar) or Flow (ml/min)
-- Example structure:
-  ```
-  | Time / s | Pressure / bar |
-  |----------|---------------|
-  | 0        | 1.013        |
-  | 1        | 1.014        |
-  ```
+The time-lag method is used to determine gas transport properties in membrane materials:
+- Diffusion coefficient (D)
+- Permeability coefficient (P)
+- Solubility coefficient (S)
 
-## Using the Application
+## Mathematical Framework
 
-1. Loading Data
-   - Click 'Select file' dropdown
-   - Choose your `.xlsx` file from the data directory
+1. Time Lag Definition
+   - The time lag (θ) is determined from the intersection of the steady-state asymptote with the time axis
+   - θ = L²/6D, where L is membrane thickness
 
-2. Setting Parameters
-   - Enter membrane diameter (cm)
-   - Enter membrane thickness (cm)
-   - Enter gas flow rate (ml/min)
+2. Key Parameters
+   - D = L²/6θ (diffusion coefficient)
+   - P = J×L/Δp (permeability coefficient)
+   - S = P/D (solubility coefficient)
 
-3. Stabilization Time
-   - Auto detect: Let the program find the steady-state region
-   - Manual: Input custom time range for steady-state analysis
-
-4. Running Analysis
-   - Click 'Run Analysis'
-   - View results in the text box
-   - Examine the generated plots
-
-5. Saving Results
-   - Use 'Save' button on each plot to export as PNG or SVG
-   - Results are displayed in the textbox and can be copied
-
-## Tips
-- Ensure consistent units in your data files
-- Use the UI scaling options if plots or text are too small/large
-- Hover over '?' icons for additional information
-
-## Advanced Features
-
-1. Custom Stabilization Time
-2. Plot Customization
-3. Batch Processing
-
-[Detailed usage instructions...]
+Where:
+- L = membrane thickness
+- J = steady-state flux
+- Δp = pressure difference
