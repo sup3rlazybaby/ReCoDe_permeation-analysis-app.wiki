@@ -50,4 +50,4 @@
 2. Plot Customization
 3. Batch Processing
 
-[Detailed usage instructions...]
+#TODO [Detailed usage instructions...]
